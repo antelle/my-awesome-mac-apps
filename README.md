@@ -34,6 +34,7 @@ Here are diverse apps without any specific audience.
 - [KnockKnock](https://objective-see.com/products/knockknock.html) – See what's persistently installed on your Mac
 - [Anki](https://apps.ankiweb.net/) – Powerful, intelligent flash cards
 - [KayCastr](https://github.com/keycastr/keycastr) – An open-source keystroke visualizer
+- [ReMynd](https://remyndai.com) – macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Development
 
